@@ -1,6 +1,6 @@
 # SiteLog for Android
 
-**[Download SiteLog 1.3 open beta (APK)](https://github.com/Madslayer-web/SiteLog-Downloads/releases/download/v1.3-beta2/SiteLog-Beta.apk)**
+**[Download SiteLog 1.3 open beta (APK)](https://github.com/Madslayer-web/SiteLog-Downloads/raw/refs/heads/main/SiteLog-Beta.apk)**
 
 Organize site photos and notes by job. Compare before and after photos and export PDF reports. No registration or activation code is required.
 
